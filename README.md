@@ -1,6 +1,5 @@
-![Portfolio Screenshot](https://drive.google.com/file/d/1tTIBJWogE1j1s2Dk4HZBPXC1jGH_9wpg/view?usp=sharing)
+![Asmita's Profile](https://drive.google.com/uc?export=view&id=1tTIBJWogE1j1s2Dk4HZBPXC1jGH_9wpg)
 
-🔗 **View Portfolio:** [Asmita Singh Yadav](https://asmita-portfolio.netlify.app/)  
 
 ---
 
